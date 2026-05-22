@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<title>Sjoerd.r</title>
+<link rel="icon" type="image/png" href="https://i.postimg.cc/Hn0DN9ZW/s-letter.webp">
+<meta charset="utf-8">
+<link rel="stylesheet" href="css/basis.css">
+</head>
+<body>
+    <div class="container">
+
+        <div id="header">Sjoerd globalexploration</div>
+
+        <div id="menu">
+          <a href="home.html" class="button" target="inhoud">HOME</a>
+            <button onclick="showContent('sponsor')">Sponsoracties</button>
+            <button onclick="showContent('global')">Global Exploration</button>
+            <button onclick="showContent('mezelf')">Mezelf</button>
+
+        </div>
+
+        <div id="content">Kies een menu-optie.
+		</div>
+        <div id="footer">Volg mij op instagram Sjoerd_globalexploration</div>
+    </div>
+</body>
+    <script>
+    function showContent(section) {
+        const content = document.getElementById("content");
+
+        if (section === "sponsor") {
+            content.innerHTML = "<h2>Sponsoracties</h2><p>Hier komen de sponsoracties!</p>";
+        } 
+        else if (section === "global") {
+            content.innerHTML = "<h2>Global Exploration</h2><p>Informatie over Global Exploration.</p>";
+        } 
+        else if (section === "mezelf") {
+            content.innerHTML = "<h2>Mezelf</h2><p>Informatie over jezelf.</p>";
+        }
+    }
+
+function showContent(section) {
+    const content = document.getElementById("content");
+
+    if (section === "sponsor") {
+        content.innerHTML = "<h2>Sponsoracties</h2><p>Hier komen de sponsoracties!</p>";
+    } 
+    else if (section === "global") {
+        content.innerHTML = "<h2>Global Exploration</h2><p>Informatie over Global Exploration.</p>";
+    } 
+   else if (section === "mezelf") {
+    content.innerHTML = `
+        <div class="card">
+            <h2>Over mij</h2>
+            <p>
+                Hallo! Mijn naam is <strong>Sjoerd Roelofsen</strong> en ik ben 16 jaar oud.  
+                Ik ben iemand die altijd in is voor avontuur – of dat nu op het voetbalveld is, 
+                of wanneer ik iets doe met mijn vrienden. We zijn vaak buiten te vinden, 
+                lachen veel en verzinnen altijd wel iets leuks om te doen.
+            </p>
+
+            <p>
+                Reizen is een van de dingen waar ik het meest van geniet. 
+                Ik heb al een paar bijzondere plekken van de wereld mogen zien.  
+                Zo ben ik in <strong>Marokko</strong> geweest, waar de kleurrijke souks en de woestijn 
+                echt indruk op me maakten.  
+                Ook heb ik <strong>Belize</strong> en <strong>Guatemala</strong> bezocht – landen vol jungle, 
+                vriendelijke mensen en hele andere culturen dan we hier gewend zijn.  
+                En dan natuurlijk <strong>Thailand</strong>, met zijn mooie stranden, drukke steden 
+                en heerlijk eten.
+            </p>
+
+            <p>
+                Al die reizen hebben me nieuwsgierig gemaakt naar de wereld, en ik hoop in de toekomst 
+                nog veel meer plekken te ontdekken. Maar voor nu geniet ik van het leven zoals het komt: 
+                sporten, vrienden, en af en toe een nieuw avontuur.
+            </p>
+        </div>
+    `;
+}
+}
+</script>
+
+
+</body>
+</html>
