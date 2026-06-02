@@ -1,86 +1,87 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-<title>Sjoerd.r</title>
-<link rel="icon" type="image/png" href="https://i.postimg.cc/Hn0DN9ZW/s-letter.webp">
-<meta charset="utf-8">
-<link rel="stylesheet" href="css/basis.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Heaven Weert</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
 
-        <div id="header">Sjoerd globalexploration</div>
+    <header>
+        <nav>
+            <h1>Blue Heaven Weert</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#over">Over ons</a></li>
+                <li><a href="#activiteiten">Activiteiten</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        <div id="menu">
-          <a href="home.html" class="button" target="inhoud">HOME</a>
-            <button onclick="showContent('sponsor')">Sponsoracties</button>
-            <button onclick="showContent('global')">Global Exploration</button>
-            <button onclick="showContent('mezelf')">Mezelf</button>
-
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>Welkom bij Blue Heaven</h2>
+            <p>De nieuwe beachclub van Weert voor jongeren, zon, muziek en gezelligheid.</p>
+            <a href="#activiteiten" class="button">Bekijk activiteiten</a>
         </div>
+    </section>
 
-        <div id="content">Kies een menu-optie.
-		</div>
-        <div id="footer">Volg mij op instagram Sjoerd_globalexploration</div>
-    </div>
-</body>
-    <script>
-    function showContent(section) {
-        const content = document.getElementById("content");
+    <section id="over" class="section">
+        <h2>Over Blue Heaven Weert</h2>
+        <p>
+            Blue Heaven Weert is een beachclub, café en club bij het Blauwe Meertje in Weert.
+            Overdag kun je bij ons zwemmen, zonnen, eten, drinken en relaxen. 
+            In de avond verandert Blue Heaven in een gezellige uitgaansplek met DJ’s, muziek en thema-avonden.
+        </p>
+    </section>
 
-        if (section === "sponsor") {
-            content.innerHTML = "<h2>Sponsoracties</h2><p>Hier komen de sponsoracties!</p>";
-        } 
-        else if (section === "global") {
-            content.innerHTML = "<h2>Global Exploration</h2><p>Informatie over Global Exploration.</p>";
-        } 
-        else if (section === "mezelf") {
-            content.innerHTML = "<h2>Mezelf</h2><p>Informatie over jezelf.</p>";
-        }
-    }
+    <section id="activiteiten" class="section cards-section">
+        <h2>Wat kun je bij ons doen?</h2>
 
-function showContent(section) {
-    const content = document.getElementById("content");
+        <div class="cards">
+            <div class="card">
+                <h3>Zwemmen & Relaxen</h3>
+                <p>Geniet overdag van zon, water en een ontspannen beachclub-sfeer.</p>
+            </div>
 
-    if (section === "sponsor") {
-        content.innerHTML = "<h2>Sponsoracties</h2><p>Hier komen de sponsoracties!</p>";
-    } 
-    else if (section === "global") {
-        content.innerHTML = "<h2>Global Exploration</h2><p>Informatie over Global Exploration.</p>";
-    } 
-   else if (section === "mezelf") {
-    content.innerHTML = `
-        <div class="card">
-            <h2>Over mij</h2>
-            <p>
-                Hallo! Mijn naam is <strong>Sjoerd Roelofsen</strong> en ik ben 16 jaar oud.  
-                Ik ben iemand die altijd in is voor avontuur – of dat nu op het voetbalveld is, 
-                of wanneer ik iets doe met mijn vrienden. We zijn vaak buiten te vinden, 
-                lachen veel en verzinnen altijd wel iets leuks om te doen.
-            </p>
+            <div class="card">
+                <h3>Horeca</h3>
+                <p>Bestel lekkere drankjes, snacks en hapjes tegen betaalbare prijzen.</p>
+            </div>
 
-            <p>
-                Reizen is een van de dingen waar ik het meest van geniet. 
-                Ik heb al een paar bijzondere plekken van de wereld mogen zien.  
-                Zo ben ik in <strong>Marokko</strong> geweest, waar de kleurrijke souks en de woestijn 
-                echt indruk op me maakten.  
-                Ook heb ik <strong>Belize</strong> en <strong>Guatemala</strong> bezocht – landen vol jungle, 
-                vriendelijke mensen en hele andere culturen dan we hier gewend zijn.  
-                En dan natuurlijk <strong>Thailand</strong>, met zijn mooie stranden, drukke steden 
-                en heerlijk eten.
-            </p>
+            <div class="card">
+                <h3>Waterfietsen</h3>
+                <p>Huur een waterfiets en beleef het Blauwe Meertje op een leuke manier.</p>
+            </div>
 
-            <p>
-                Al die reizen hebben me nieuwsgierig gemaakt naar de wereld, en ik hoop in de toekomst 
-                nog veel meer plekken te ontdekken. Maar voor nu geniet ik van het leven zoals het komt: 
-                sporten, vrienden, en af en toe een nieuw avontuur.
-            </p>
+            <div class="card">
+                <h3>DJ-avonden</h3>
+                <p>In de avond organiseren wij feesten met DJ’s, thema-avonden en muziek.</p>
+            </div>
         </div>
-    `;
-}
-}
-</script>
+    </section>
 
+    <section class="section why">
+        <h2>Waarom Blue Heaven?</h2>
+        <p>
+            Wij richten ons vooral op jongeren vanaf 16 jaar uit Weert en omgeving. 
+            Door onze locatie buiten het centrum is er meer ruimte, minder overlast en een unieke sfeer.
+            Blue Heaven is dé plek waar strandgevoel en uitgaan samenkomen.
+        </p>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>Contact</h2>
+        <p><strong>Locatie:</strong> Omgeving Blauwe Meertje, Weert</p>
+        <p><strong>Email:</strong> info@blueheavenweert.nl</p>
+        <p><strong>Instagram:</strong> @blueheavenweert</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Blue Heaven Weert | Beachclub & Club</p>
+    </footer>
 
 </body>
 </html>

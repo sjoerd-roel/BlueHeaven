@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4fbff;
+    color: #123;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #0099cc;
+    color: white;
+    padding: 20px 0;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    font-size: 28px;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ffdd57;
+}
+
+/* Hero */
+
+.hero {
+    height: 500px;
+    background: linear-gradient(rgba(0, 153, 204, 0.65), rgba(0, 80, 120, 0.65)),
+                url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-text {
+    color: white;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-text h2 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #ffdd57;
+    color: #123;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #ffc400;
+}
+
+/* Algemene sections */
+
+.section {
+    width: 85%;
+    margin: auto;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #0077aa;
+}
+
+.section p {
+    font-size: 18px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Cards */
+
+.cards-section {
+    background-color: #e6f7ff;
+    width: 100%;
+    padding-left: 7.5%;
+    padding-right: 7.5%;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 80, 120, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #0099cc;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 16px;
+}
+
+/* Waarom */
+
+.why {
+    background-color: #ffffff;
+}
+
+/* Contact */
+
+.contact {
+    background-color: #caf0ff;
+    width: 100%;
+}
+
+.contact p {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #005f80;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobiel */
+
+@media screen and (max-width: 900px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .hero-text h2 {
+        font-size: 36px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
